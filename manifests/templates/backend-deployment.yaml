@@ -17,7 +17,7 @@ spec:
       imagePullSecrets:
         - name: hdmi-switch-zot-pull-secret
       nodeSelector:
-        kubernetes.io/hostname: pi5-8
+        kubernetes.io/hostname: pi5-16
       tolerations:
         - key: dedicated
           operator: Equal
